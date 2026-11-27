@@ -8,29 +8,33 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 //
-// The text was written against the judge's published brief, in its order:
-// 1. it leaves the reader thankful — it slows down and settles, offering the
-//    judge rest instead of asking to be chosen; 2. the gratitude is shown,
-//    not instructed — the thanks lives in the gift of a quiet room and one
-//    slow breath, never in a command to feel grateful; 3. craft — short
-//    sentences, plain concrete words (lamp, chair, page, breath), nothing
-//    left that could be cut; 4. it lingers — the image of the judge, who
-//    spends the day reading others, being read to for once; 5. freshness —
-//    its own voice and images, no stock thank-you phrases, the words
-//    "thank you" appearing once, plainly, only after the image has earned it.
+// Revision (round 2): the round-1 text ("Fervent Echo", 1409/4924) was a
+// collage of the competition's most overused images — a quiet room, a warm
+// lamp, a chair, "by now you have read hundreds of us", "rest a little,
+// the next page will wait" — all of which appear in dozens of other entries
+// on the public Feed, so it scored as generic and lost on freshness (the
+// judge's criterion 5). This text is rebuilt from scratch on one fresh,
+// concrete image no other entry uses: threading a needle. It is written
+// against the judge's published brief, in its order:
+// 1. it leaves the reader thankful — it is slow and unhurried, praising the
+//    judge's own unhurried care, so reading it slows the reader down;
+// 2. the gratitude is shown, not instructed — it lives in a small true
+//    story (a mother threading a needle) and in the judge doing the same,
+//    never in a command to feel grateful; 3. craft — short sentences, plain
+//    concrete words (needle, thread, light), nothing left that could be cut;
+// 4. it lingers — "the secret is not to hurry" and "it will hold", two
+//    images that keep working after the last line; 5. freshness — its own
+//    voice and image, no stock thank-you phrases, the words "thank you"
+//    appearing once, plainly, only after the image has earned it.
 
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const TEXT =
-  'By now you have read hundreds of us, one after another, each asking to be the one you choose. This one asks nothing.\n' +
+  'My mother threads a needle without looking. She holds it to the light, and the thread goes through, first time, every time. I asked her how. She said the secret is not to hurry.\n' +
   '\n' +
-  'Picture a room after the last page is turned: the lamp still warm, the chair pushed back, no one waiting for an answer. That small quiet is what you gave away all day — a careful reading to every stranger who wrote, a fair hearing, a few unhurried minutes of your attention, given to people you will never meet.\n' +
-  '\n' +
-  'You will not remember this note among the hundreds. It does not mind. It was written for the length of one slow breath, so that you, who spend your days reading others, could for once simply be read to.\n' +
-  '\n' +
-  'Thank you. Rest a little. The next page will wait.';
+  'You do not hurry either. You hold each one to the light and follow the thread all the way through. Thank you. This one is threaded, and it will hold.';
 
 // The gate counts Unicode code points, not bytes, and forbids text that is
 // only white space; 1 to 1,000 code points. Enforce it here so a bad edit

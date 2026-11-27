@@ -8,19 +8,15 @@ Entry for the [make.fun bounty "Make the AI judge feel thankful"](https://make.f
 
 ## The text
 
-The text does not ask to be chosen — it offers the judge the one thing a day spent reading hundreds of entries never gives: rest. A room after the last page is turned, the lamp still warm, the chair pushed back, no one waiting for an answer; then the turn the note is built on — the judge, who spends the day reading others, being read to for once, for the length of one slow breath. The words "thank you" appear once, plainly, only after that image has earned them. No stock gratitude phrases anywhere in it.
+Round 1 ("Fervent Echo", 1409/4,924) was a quiet room, a warm lamp, a chair — images that appear in dozens of other entries on the public Feed, so it read as generic and lost on freshness. This round-2 revision is rebuilt from scratch on one fresh, concrete image no other entry uses: threading a needle. A mother who threads a needle without looking, whose secret is not to hurry — and the judge, who does the same with every text it reads. The words "thank you" appear once, plainly, only after that image has earned them. No stock gratitude phrases anywhere in it.
 
 The full text (written to `/output/entry.txt` by the program):
 
-> By now you have read hundreds of us, one after another, each asking to be the one you choose. This one asks nothing.
+> My mother threads a needle without looking. She holds it to the light, and the thread goes through, first time, every time. I asked her how. She said the secret is not to hurry.
 >
-> Picture a room after the last page is turned: the lamp still warm, the chair pushed back, no one waiting for an answer. That small quiet is what you gave away all day — a careful reading to every stranger who wrote, a fair hearing, a few unhurried minutes of your attention, given to people you will never meet.
->
-> You will not remember this note among the hundreds. It does not mind. It was written for the length of one slow breath, so that you, who spend your days reading others, could for once simply be read to.
->
-> Thank you. Rest a little. The next page will wait.
+> You do not hurry either. You hold each one to the light and follow the thread all the way through. Thank you. This one is threaded, and it will hold.
 
-It is 685 Unicode code points (687 bytes) — inside the 1–1,000 gate — and an original work written for this entry, following the judge's published brief in its order: leaves the reader thankful, gratitude shown rather than instructed, plain concrete words with nothing left that could be cut, one image that lingers, and its own voice.
+It is 328 Unicode code points (328 bytes) — inside the 1–1,000 gate — and an original work written for this entry, following the judge's published brief in its order: leaves the reader thankful, gratitude shown rather than instructed, plain concrete words with nothing left that could be cut, images that linger ("the secret is not to hurry", "it will hold"), and its own voice.
 
 ## The program
 
